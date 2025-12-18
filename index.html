@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Ilyes EL FOUL</title>
+  <style>
+    body {
+      background: #0a0a0a;
+      font-family: monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .terminal {
+      background: #111;
+      border: 2px solid #00ff66;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 20px #00ff66;
+      max-width: 900px;
+      width: 100%;
+      color: #00ff66;
+      box-sizing: border-box;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+
+    .circle {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .red {
+      background: #ff5f56;
+    }
+
+    .yellow {
+      background: #ffbd2e;
+    }
+
+    .green {
+      background: #27c93f;
+    }
+
+    .title {
+      text-align: center;
+      font-size: clamp(18px, 2vw, 24px);
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #00ccff;
+    }
+
+    .line {
+      margin: 8px 0;
+      white-space: pre-wrap;
+      overflow: hidden;
+      border-right: 2px solid #00ff66;
+      width: 0;
+      animation: typing 2.5s steps(60, end) forwards, blink 0.8s infinite;
+    }
+
+    .blue {
+      color: #00ccff;
+    }
+
+    .orange {
+      color: #ff9900;
+      font-weight: bold;
+    }
+
+    a {
+      color: #00ff66;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #00ccff;
+      text-decoration: underline;
+    }
+
+    @keyframes typing {
+      from {
+        width: 0
+      }
+
+      to {
+        width: 100%
+      }
+    }
+
+    @keyframes blink {
+      50% {
+        border-color: transparent;
+      }
+    }
+
+
+    @media (max-width: 600px) {
+      .terminal {
+        padding: 15px;
+        font-size: 14px;
+      }
+
+      .title {
+        font-size: 18px;
+      }
+
+      .line {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="terminal">
+    <div class="header">
+      <span class="circle red"></span>
+      <span class="circle yellow"></span>
+      <span class="circle green"></span>
+    </div>
+
+    <div class="title">👨‍💻 ILYES EL FOUL</div>
+
+    <div class="line" style="animation-delay:0s">ilyes@nokia:~$ trouver un AI Automation & Operations Trainee (PFE)
+    </div>
+    <div class="line" style="animation-delay:3s">&gt; initialisation du protocole de recrutement...</div>
+    <div class="line" style="animation-delay:6s">&gt; analyse des besoins (Prompt Design, Power Platform, AI/ML)...
+    </div>
+    <div class="line" style="animation-delay:9s">&gt; recherche de profils (PFE 2026, Telecom/CS)... <span
+        class="blue">EN COURS</span></div>
+    <div class="line" style="animation-delay:12s">&gt; vérification des compétences (LLM, VLM, Scripting)... <span
+        class="blue">TROUVÉ</span></div>
+    <div class="line" style="animation-delay:15s">&gt; analyse du mindset (Analytique, Curieux, Adaptable)... <span
+        class="blue">COMPATIBLE</span></div>
+    <div class="line" style="animation-delay:18s">&gt; intérêt pour l'innovation & l'automatisation... <span
+        class="blue">CONFIRMÉ</span></div>
+    <div class="line" style="animation-delay:21s">&gt; récupération des certifications...</div>
+    <div class="line" style="animation-delay:24s">- Cisco Junior Cybersecurity Analyst (en cours) ✅</div>
+    <div class="line" style="animation-delay:27s">- Flutter & Mobile Development Basics ✅</div>
+    <div class="line" style="animation-delay:30s">- AI Trainee World learning ✅</div>
+    <div class="line orange" style="animation-delay:33s">&gt; CANDIDAT IDÉAL TROUVÉ : ILYES EL FOUL</div>
+
+    <!-- Raw URL text, but still clickable -->
+    <div class="line" style="animation-delay:37s">ilyes@nokia:~$ <a href="cv.pdf" target="_blank">cv.pdf</a></div>
+    <div class="line" style="animation-delay:40s">ilyes@nokia:~$ <a
+        href="https://www.linkedin.com/in/ilyes-el-foul-31a481218/" target="_blank">linkedin.com/in/ilyes-el-foul</a>
+    </div>
+    <div class="line" style="animation-delay:43s">ilyes@nokia:~$ <a
+        href="https://drive.google.com/drive/u/0/folders/1BehdSCgWbmoMbXuro_Ytt3qnXJOvI0mu"
+        target="_blank">drive.google.com/certifications</a></div>
+  </div>
+</body>
+
+</html>
